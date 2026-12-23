@@ -32,7 +32,7 @@ I successfully completed the IBM SkillsBuild program and received a certificate 
 
 ### Certificate
 
-![IBM SkillsBuild Certificate](certificate.png)
+![IBM SkillsBuild Certificate](ibm.jpeg)
 
 ## 👩‍💻 Project Information
 
